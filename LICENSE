@@ -1,4 +1,14 @@
-int main(int argc, char *argv[])
-{
-	
-}
+Do Whatever the Hell You Want (DWTHYW) License, 2026
+
+Just put my name somewhere (Darren Chase Papa)
+
+What counts (pick one, id be smilling if you did all of them):
+* My name in a README
+* Every file has a comment up top with my name
+* A file with my name
+(content can be anything, optionally a comment about the project or a note addressed to me)
+
+More stuff:
+* If you add features outside of blinking LEDs, 
+delays, and pin selection, you can officially claim it as a variant of OSFD/LED BUT no longer
+under this license.
